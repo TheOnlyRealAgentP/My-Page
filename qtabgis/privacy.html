@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy · qTabGIS</title>
+<meta name="description" content="qTabGIS and qTabGIS LTS collect no data about you. No accounts, ads, analytics or tracking.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="icon.png" type="image/png">
+<style>
+  :root {
+    --bg: #0b0e13; --card: #121821; --line: rgba(255, 255, 255, 0.09);
+    --text: #e9eef5; --muted: #9aa6b6; --accent: #3d8bff; --good: #34c759;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f5f7fa; --card: #ffffff; --line: rgba(0, 0, 0, 0.1); --text: #111823; --muted: #566273; --accent: #1f6fe5; --good: #1e9e47; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  header img { width: 44px; height: 44px; border-radius: 11px; }
+  header a { color: var(--text); text-decoration: none; font-weight: 700; font-size: 20px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 21px; margin: 36px 0 8px; }
+  p, li { color: var(--text); }
+  .muted, small { color: var(--muted); }
+  a { color: var(--accent); }
+  .promise { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 24px 0; }
+  .promise ul { margin: 0; padding: 0; list-style: none; }
+  .promise li { padding: 4px 0 4px 30px; position: relative; }
+  .promise li::before { content: "✓"; position: absolute; left: 4px; color: var(--good); font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  td:first-child { white-space: nowrap; }
+  .table-wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="icon.png" alt=""><strong style="font-size:20px">qTabGIS</strong></header>
+
+  <h1>qTabGIS collects no data about you.</h1>
+  <p class="muted">Updated 24 December 2026. This covers the Android apps qTabGIS and qTabGIS LTS, made by Harrison Stewart. They are unofficial ports of QGIS and are not made or endorsed by QGIS.ORG.</p>
+
+  <div class="promise">
+    <ul>
+      <li>No accounts and no sign-in to us.</li>
+      <li>No ads, no analytics and no tracking.</li>
+      <li>No servers of ours. Your maps and data stay on your device unless you send them somewhere.</li>
+      <li>Nothing is sold or shared, because we receive nothing.</li>
+    </ul>
+  </div>
+
+  <h2>Your files</h2>
+  <p>A desktop GIS works with files wherever you keep them, and one project often points to many files in several folders. That is why the app asks for access to the files on your device. It opens and saves the files you choose, and looks for the ones a project refers to. It never uploads them. You can say no, or take the permission back in Android's settings, and still use the app's own folder.</p>
+
+  <h2>Your location</h2>
+  <p>Location is used only while you use the GPS tools, to show where you are on the map and to add points you record. It stays on your device, in the projects and files you save.</p>
+
+  <h2>When the app uses the internet</h2>
+  <p>These services are run by others, and like any website they can see your IP address and what is asked for:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Service</th><th>When</th></tr>
+    <tr><td>QGIS.ORG</td><td>The news on the start page, the check for a newer QGIS, and the list of plugins. All three can be turned off in Settings.</td></tr>
+    <tr><td>Map and data servers</td><td>When you add an online layer, such as OpenStreetMap tiles, a web map service or a database. They receive the area you are looking at, and a password only if you entered one for that server.</td></tr>
+    <tr><td>Place search</td><td>When you type an address into the search box, it is sent to OpenStreetMap's Nominatim service.</td></tr>
+    <tr><td>Plugins</td><td>When you install plugins made by others. They follow their own rules, so read about a plugin before you install it.</td></tr>
+  </table></div>
+
+  <h2>Passwords</h2>
+  <p>Passwords for map servers and databases can be kept in QGIS's encrypted store on your device, protected by a master password only you know.</p>
+
+  <h2>Deleting everything</h2>
+  <p>Uninstall the app, or clear its storage in Android's settings, and its settings and caches are gone. Files you saved in your own folders stay until you delete them.</p>
+
+  <h2>Children</h2>
+  <p>The apps are tools for general use. They collect nothing from anyone, children included.</p>
+
+  <h2>Changes and questions</h2>
+  <p>If this ever changes, this page will say so before the change takes effect. To ask something, use the developer contact on the app's Google Play page.</p>
+</main>
+</body>
+</html>
