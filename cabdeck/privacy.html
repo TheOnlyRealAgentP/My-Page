@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy · CabDeck</title>
+<meta name="description" content="CabDeck collects no data about you. No accounts, ads, analytics or tracking.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="icon.png" type="image/png">
+<style>
+  :root {
+    --bg: #0b0e13; --card: #121821; --line: rgba(255, 255, 255, 0.09);
+    --text: #e9eef5; --muted: #9aa6b6; --accent: #3d8bff; --good: #34c759;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f5f7fa; --card: #ffffff; --line: rgba(0, 0, 0, 0.1); --text: #111823; --muted: #566273; --accent: #1f6fe5; --good: #1e9e47; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  header img { width: 44px; height: 44px; border-radius: 11px; }
+  header a { color: var(--text); text-decoration: none; font-weight: 700; font-size: 20px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 21px; margin: 36px 0 8px; }
+  p, li { color: var(--text); }
+  .muted, small { color: var(--muted); }
+  a { color: var(--accent); }
+  .promise { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 24px 0; }
+  .promise ul { margin: 0; padding: 0; list-style: none; }
+  .promise li { padding: 4px 0 4px 30px; position: relative; }
+  .promise li::before { content: "✓"; position: absolute; left: 4px; color: var(--good); font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  td:first-child { white-space: nowrap; }
+  .table-wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="icon.png" alt=""><strong style="font-size:20px">CabDeck</strong></header>
+
+  <h1>CabDeck collects no data about you.</h1>
+  <p class="muted">Updated 24 December 2026. This covers the Android app CabDeck (CabDeck: Car Hub), made by Harrison Stewart.</p>
+
+  <div class="promise">
+    <ul>
+      <li>No accounts and no sign-in.</li>
+      <li>No ads, no analytics and no tracking.</li>
+      <li>No servers of ours. What the app reads and saves stays on your phone.</li>
+      <li>Nothing is sold or shared, because we receive nothing.</li>
+    </ul>
+  </div>
+
+  <h2>What the app uses, and why</h2>
+  <p>Every permission is optional. You can take it back in Android's settings.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Access</th><th>What for</th></tr>
+    <tr><td>Car data</td><td>Fuel, range, speed and mileage from Android Auto, to show them on the car's screen and to warn about low fuel. Not kept.</td></tr>
+    <tr><td>Bluetooth</td><td>To talk to the OBD-II adapter you choose. The app lists devices already paired with your phone and never scans for others.</td></tr>
+    <tr><td>Notification access</td><td>Android requires it before an app may control music. CabDeck shows what is playing and lets you play, pause and skip. It doesn't read your notifications.</td></tr>
+    <tr><td>Notifications</td><td>To show alerts, such as an engine that is too hot.</td></tr>
+    <tr><td>Internet</td><td>For buttons you make with a web address, and for Wi-Fi adapters.</td></tr>
+  </table></div>
+  <p>The app never asks for your location.</p>
+
+  <h2>Engine data and trouble codes</h2>
+  <p>They come from your adapter straight to your phone. The app remembers which trouble codes it has already told you about, so it doesn't repeat the alert. It doesn't read the car's identification number (VIN).</p>
+
+  <h2>Your buttons</h2>
+  <p>The places, phone numbers and web addresses you enter are saved in the app's private storage on your phone and are left out of Android's backups, because an address might open your garage. They leave the app only when you press a button:</p>
+  <ul>
+    <li><strong>Go to a place:</strong> the place is handed to your maps app.</li>
+    <li><strong>Call:</strong> the number is handed to your phone app.</li>
+    <li><strong>Web address:</strong> the app contacts only that address. Whoever runs it can see your IP address and the request, like any website. Addresses outside your home network must use a secure connection (https).</li>
+  </ul>
+  <p>Those apps and services follow their own privacy policies.</p>
+
+  <h2>Google</h2>
+  <p>The app is installed through Google Play and shown by Android Auto. Google handles data from those services under its own privacy policy.</p>
+
+  <h2>Deleting everything</h2>
+  <p>Uninstall the app, or clear its storage in Android's settings, and everything it saved is gone.</p>
+
+  <h2>Children</h2>
+  <p>CabDeck is made for drivers and isn't aimed at children. It collects nothing from anyone.</p>
+
+  <h2>Changes and questions</h2>
+  <p>If this ever changes, this page will say so before the change takes effect. To ask something, use the developer contact on the app's Google Play page.</p>
+</main>
+</body>
+</html>
