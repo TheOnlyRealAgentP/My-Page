@@ -44,6 +44,9 @@ calendar/                   calendar page: my events, talks, BYU academic calend
 research/template/          research explainer template (copy this per project)
 research/explainer.css|js   shared styles and behavior for explainers
 
+oneslicer/                  short address (harrisonpstewart.com/oneslicer/) that opens the OneSlicer web app
+404.html                    not-found page; also catches /OneSlicer typed with capitals
+
 assets/                     favicon, us-contours.svg (the background map), and the headshot
 ```
 
