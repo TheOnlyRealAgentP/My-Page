@@ -351,8 +351,8 @@ window.SITE = {
               icon: "cube",
               kicker: "3D printing",
               title: "OneSlicer",
-              desc: "A slicer turns a 3D model into the file your printer follows. This one runs right in the browser, even on a Chromebook or a phone, with nothing to install and no account. Pick your printer, drop in a model and save the print file. Your models never leave your device. It's built on OrcaSlicer's engine, and the parts I'm adding are in Rust. It's still an early test, so look over the preview before you print.",
-              tags: ["Rust", "WebAssembly", "OrcaSlicer engine", "Android"],
+              desc: "A slicer turns a 3D model into the file your printer follows. This one runs right in the browser, even on a Chromebook or a phone, with nothing to install and no account. Pick your printer, drop in a model and save the print file. Your models never leave your device. You can also design parts in it and see what a print will cost. It's built on OrcaSlicer's engine, and the parts I'm adding are in Rust. It's still an early test, so look over the preview before you print.",
+              tags: ["Rust", "WebAssembly", "OrcaSlicer engine", "Android", "Linux"],
               status: "Early test",
               featured: true,
               span: 6,
@@ -365,6 +365,7 @@ window.SITE = {
               },
               actions: [
                 { label: "Open OneSlicer", icon: "cube", href: "https://theonlyrealagentp.github.io/OneSlicer/app/", primary: true },
+                { label: "Wiki", icon: "book-open", href: "https://theonlyrealagentp.github.io/OneSlicer/wiki/" },
                 { label: "About it", icon: "info", href: "https://theonlyrealagentp.github.io/OneSlicer/" },
                 { label: "Code", icon: "github-logo", href: "https://github.com/TheOnlyRealAgentP/OneSlicer" },
                 { label: "Share", icon: "share-network", share: "https://harrisonpstewart.com/oneslicer/" },
